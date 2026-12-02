@@ -1,0 +1,74 @@
+name: Release
+
+# Push a tag (v*) to publish every extension under extensions/ as a prebuilt
+# bundle, <name>.zip with a single <name>/ root — the folder Tinycast keeps in
+# its extensions directory. A consumer that installs without building (e.g.
+# nix fetchzip) pins a tag plus each zip's hash.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    outputs:
+      extensions: ${{ steps.list.outputs.extensions }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: list
+        run: |
+          echo "extensions=$(find extensions -mindepth 1 -maxdepth 1 -type d -printf '%f\n' | sort | jq -R . | jq -cs .)" >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: discover
+    name: ${{ matrix.extension }}
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        extension: ${{ fromJSON(needs.discover.outputs.extensions) }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version-file: extensions/${{ matrix.extension }}/package.json
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+
+      # The same gate as CI (install, typecheck, lint, test, ray build), minus the runtime smoke.
+      - name: Check and build
+        env:
+          OUT_DIR: ${{ runner.temp }}/build
+        run: scripts/check.sh "extensions/${{ matrix.extension }}"
+
+      # Source maps are dropped, as Tinycast does on install.
+      - name: Zip
+        working-directory: ${{ runner.temp }}/build
+        run: |
+          find "${{ matrix.extension }}" -name '*.map' -delete
+          zip -qrX "$RUNNER_TEMP/${{ matrix.extension }}.zip" "${{ matrix.extension }}"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: zip-${{ matrix.extension }}
+          path: ${{ runner.temp }}/${{ matrix.extension }}.zip
+
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: zip-*
+          merge-multiple: true
+          path: dist
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/*.zip --repo "$GITHUB_REPOSITORY" --title "$GITHUB_REF_NAME" --generate-notes

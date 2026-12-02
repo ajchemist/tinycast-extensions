@@ -32,6 +32,13 @@ daily after Tinycast Personal's nightly build:
 6. in Tinycast's own JS runtime from `ajchemist/tinycast@personal`: the scenarios in
    `smoke/<name>.mjs` when there are any, otherwise each command is launched once
 
+## Releases
+
+Pushing a `v*` tag runs the same checks as CI, then publishes every extension as a prebuilt
+bundle, `<name>.zip` with a single `<name>/` root (source maps dropped), attached to the GitHub
+release of that tag. Installing one is unzipping it into Tinycast's extensions directory; nothing
+is built on the host.
+
 ## Smoke scenarios
 
 `scripts/smoke.mjs` runs a built extension the way the palette does — it reads the rendered tree,
