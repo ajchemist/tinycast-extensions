@@ -27,7 +27,16 @@ const running = () =>
     () => false,
   );
 
+// A failure (Herdr not installed, no `open`) is a HUD, not an uncaught error.
 export default async function Command() {
+  try {
+    await toggle();
+  } catch (e) {
+    await showHUD(`Herdr: ${(e as Error).message}`);
+  }
+}
+
+async function toggle() {
   if (!(await running())) {
     await exec("/usr/bin/open", ["-b", BUNDLE_ID]);
     return;
