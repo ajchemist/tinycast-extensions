@@ -9,6 +9,7 @@ Add it in Tinycast under Settings → Extensions → Registries with the URL
 | Extension | What it does |
 | --- | --- |
 | [`gopass-tc`](extensions/gopass-tc) | Raycast's gopass extension, plus `otpauth://` OTP generation with live countdown rings |
+| [`herdr-nav`](extensions/herdr-nav) | Jump to any Herdr pane from anywhere — search spaces, tabs and agents across machines; one hotkey to open Herdr's navigator |
 | [`window-tools`](extensions/window-tools) | Personal window commands — Almost Maximize (Stage Manager): maximize while keeping the Stage Manager strip visible |
 
 ## Working on an extension

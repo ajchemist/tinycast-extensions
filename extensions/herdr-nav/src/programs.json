@@ -1,0 +1,798 @@
+{
+ "programs": {
+  "claude": {
+   "name": "Claude Code",
+   "match": [
+    "claude-code"
+   ]
+  },
+  "codex": {
+   "name": "Codex",
+   "match": []
+  },
+  "pi": {
+   "name": "Pi",
+   "match": []
+  },
+  "pig": {
+   "name": "PiG",
+   "match": []
+  },
+  "opencode": {
+   "name": "OpenCode",
+   "match": []
+  },
+  "cursor": {
+   "name": "Cursor",
+   "match": [
+    "agent",
+    "cursor-agent"
+   ]
+  },
+  "copilot": {
+   "name": "Copilot",
+   "match": [
+    "github-copilot"
+   ]
+  },
+  "amp": {
+   "name": "Amp",
+   "match": []
+  },
+  "grok": {
+   "name": "Grok",
+   "match": [
+    "grok-build"
+   ]
+  },
+  "dsh-tui": {
+   "name": "DeepSeek Harness",
+   "match": []
+  },
+  "goose": {
+   "name": "goose",
+   "match": []
+  },
+  "antigravity": {
+   "name": "Antigravity",
+   "match": [
+    "agy"
+   ]
+  },
+  "kimi": {
+   "name": "Kimi",
+   "match": [
+    "kimi-code",
+    "kimicodecli"
+   ]
+  },
+  "kiro": {
+   "name": "Kiro",
+   "match": [
+    "kiro-cli"
+   ]
+  },
+  "hermes": {
+   "name": "Hermes",
+   "match": []
+  },
+  "mastracode": {
+   "name": "Mastra Code",
+   "match": []
+  },
+  "qoder": {
+   "name": "Qoder",
+   "match": [
+    "qodercli"
+   ]
+  },
+  "muse": {
+   "name": "Muse",
+   "match": []
+  },
+  "crush": {
+   "name": "Crush",
+   "match": []
+  },
+  "command-code": {
+   "name": "Command Code",
+   "match": []
+  },
+  "prime-agent": {
+   "name": "Prime",
+   "match": []
+  },
+  "gemini": {
+   "name": "Gemini",
+   "match": []
+  },
+  "ollama": {
+   "name": "Ollama",
+   "match": []
+  },
+  "omp": {
+   "name": "oh-my-pi",
+   "match": [
+    "oh-my-pi"
+   ]
+  },
+  "agent": {
+   "name": "Agent",
+   "match": []
+  },
+  "shell": {
+   "name": "Shell",
+   "match": []
+  },
+  "program": {
+   "name": "Program",
+   "match": []
+  },
+  "vim": {
+   "name": "Vim",
+   "match": [
+    "vi",
+    "view"
+   ]
+  },
+  "nvim": {
+   "name": "Neovim",
+   "match": []
+  },
+  "hx": {
+   "name": "Helix",
+   "match": [
+    "helix"
+   ]
+  },
+  "emacs": {
+   "name": "Emacs",
+   "match": []
+  },
+  "nano": {
+   "name": "nano",
+   "match": []
+  },
+  "less": {
+   "name": "Pager",
+   "match": [
+    "more",
+    "man",
+    "bat"
+   ]
+  },
+  "lazygit": {
+   "name": "Git Changes",
+   "match": [
+    "gitui",
+    "tig"
+   ]
+  },
+  "git": {
+   "name": "Git",
+   "match": []
+  },
+  "gh": {
+   "name": "GitHub",
+   "match": []
+  },
+  "glab": {
+   "name": "GitLab",
+   "match": []
+  },
+  "htop": {
+   "name": "Activity",
+   "match": [
+    "btop",
+    "top",
+    "btm",
+    "glances"
+   ]
+  },
+  "ssh": {
+   "name": "SSH",
+   "match": [
+    "mosh",
+    "et"
+   ]
+  },
+  "tmux": {
+   "name": "tmux",
+   "match": [
+    "zellij",
+    "screen"
+   ]
+  },
+  "rg": {
+   "name": "Search",
+   "match": [
+    "grep",
+    "fzf",
+    "fd",
+    "find"
+   ]
+  },
+  "curl": {
+   "name": "curl",
+   "match": [
+    "wget",
+    "http",
+    "httpie",
+    "xh"
+   ]
+  },
+  "ffmpeg": {
+   "name": "FFmpeg",
+   "match": []
+  },
+  "make": {
+   "name": "Make",
+   "match": [
+    "just",
+    "ninja"
+   ]
+  },
+  "cmake": {
+   "name": "CMake",
+   "match": []
+  },
+  "jupyter": {
+   "name": "Jupyter",
+   "match": []
+  },
+  "node": {
+   "name": "Node",
+   "match": []
+  },
+  "bun": {
+   "name": "Bun",
+   "match": [
+    "bunx"
+   ]
+  },
+  "deno": {
+   "name": "Deno",
+   "match": []
+  },
+  "python": {
+   "name": "Python",
+   "match": [
+    "python3",
+    "ipython",
+    "pip",
+    "pip3"
+   ]
+  },
+  "uv": {
+   "name": "uv",
+   "match": [
+    "uvx"
+   ]
+  },
+  "poetry": {
+   "name": "Poetry",
+   "match": []
+  },
+  "ruby": {
+   "name": "Ruby",
+   "match": [
+    "irb",
+    "bundle",
+    "gem",
+    "rails"
+   ]
+  },
+  "go": {
+   "name": "Go",
+   "match": []
+  },
+  "cargo": {
+   "name": "Cargo",
+   "match": [
+    "rustc",
+    "rustup"
+   ]
+  },
+  "java": {
+   "name": "Java",
+   "match": [
+    "javac",
+    "jshell"
+   ]
+  },
+  "gradle": {
+   "name": "Gradle",
+   "match": [
+    "gradlew"
+   ]
+  },
+  "mvn": {
+   "name": "Maven",
+   "match": [
+    "mvnw"
+   ]
+  },
+  "dotnet": {
+   "name": ".NET",
+   "match": []
+  },
+  "php": {
+   "name": "PHP",
+   "match": [
+    "artisan"
+   ]
+  },
+  "composer": {
+   "name": "Composer",
+   "match": []
+  },
+  "iex": {
+   "name": "Elixir",
+   "match": [
+    "elixir",
+    "mix"
+   ]
+  },
+  "erl": {
+   "name": "Erlang",
+   "match": []
+  },
+  "ghci": {
+   "name": "Haskell",
+   "match": [
+    "ghc",
+    "stack",
+    "cabal"
+   ]
+  },
+  "ocaml": {
+   "name": "OCaml",
+   "match": [
+    "utop",
+    "dune",
+    "opam"
+   ]
+  },
+  "zig": {
+   "name": "Zig",
+   "match": []
+  },
+  "swift": {
+   "name": "Swift",
+   "match": []
+  },
+  "kotlin": {
+   "name": "Kotlin",
+   "match": [
+    "kotlinc"
+   ]
+  },
+  "scala": {
+   "name": "Scala",
+   "match": [
+    "sbt"
+   ]
+  },
+  "lua": {
+   "name": "Lua",
+   "match": [
+    "luajit"
+   ]
+  },
+  "perl": {
+   "name": "Perl",
+   "match": []
+  },
+  "julia": {
+   "name": "Julia",
+   "match": []
+  },
+  "dart": {
+   "name": "Dart",
+   "match": []
+  },
+  "flutter": {
+   "name": "Flutter",
+   "match": []
+  },
+  "tsc": {
+   "name": "TypeScript",
+   "match": [
+    "tsx",
+    "ts-node"
+   ]
+  },
+  "npm": {
+   "name": "npm",
+   "match": [
+    "npx"
+   ]
+  },
+  "pnpm": {
+   "name": "pnpm",
+   "match": []
+  },
+  "yarn": {
+   "name": "Yarn",
+   "match": []
+  },
+  "vite": {
+   "name": "Vite",
+   "match": []
+  },
+  "next": {
+   "name": "Next.js",
+   "match": []
+  },
+  "astro": {
+   "name": "Astro",
+   "match": []
+  },
+  "nuxt": {
+   "name": "Nuxt",
+   "match": [
+    "nuxi"
+   ]
+  },
+  "turbo": {
+   "name": "Turborepo",
+   "match": []
+  },
+  "webpack": {
+   "name": "webpack",
+   "match": []
+  },
+  "esbuild": {
+   "name": "esbuild",
+   "match": []
+  },
+  "vitest": {
+   "name": "Vitest",
+   "match": []
+  },
+  "jest": {
+   "name": "Jest",
+   "match": []
+  },
+  "pytest": {
+   "name": "pytest",
+   "match": []
+  },
+  "eslint": {
+   "name": "ESLint",
+   "match": []
+  },
+  "prettier": {
+   "name": "Prettier",
+   "match": []
+  },
+  "biome": {
+   "name": "Biome",
+   "match": []
+  },
+  "ruff": {
+   "name": "Ruff",
+   "match": []
+  },
+  "expo": {
+   "name": "Expo",
+   "match": []
+  },
+  "tauri": {
+   "name": "Tauri",
+   "match": []
+  },
+  "electron": {
+   "name": "Electron",
+   "match": []
+  },
+  "prisma": {
+   "name": "Prisma",
+   "match": []
+  },
+  "supabase": {
+   "name": "Supabase",
+   "match": []
+  },
+  "django-admin": {
+   "name": "Django",
+   "match": []
+  },
+  "flask": {
+   "name": "Flask",
+   "match": []
+  },
+  "fastapi": {
+   "name": "FastAPI",
+   "match": []
+  },
+  "psql": {
+   "name": "PostgreSQL",
+   "match": [
+    "postgres"
+   ]
+  },
+  "mysql": {
+   "name": "MySQL",
+   "match": [
+    "mariadb"
+   ]
+  },
+  "sqlite3": {
+   "name": "SQLite",
+   "match": [
+    "sqlite"
+   ]
+  },
+  "redis-cli": {
+   "name": "Redis",
+   "match": [
+    "redis-server"
+   ]
+  },
+  "mongosh": {
+   "name": "MongoDB",
+   "match": [
+    "mongo"
+   ]
+  },
+  "docker": {
+   "name": "Docker",
+   "match": [
+    "docker-compose",
+    "lazydocker"
+   ]
+  },
+  "podman": {
+   "name": "Podman",
+   "match": []
+  },
+  "kubectl": {
+   "name": "Kubernetes",
+   "match": [
+    "k9s",
+    "minikube",
+    "kind"
+   ]
+  },
+  "helm": {
+   "name": "Helm",
+   "match": []
+  },
+  "terraform": {
+   "name": "Terraform",
+   "match": [
+    "tofu"
+   ]
+  },
+  "ansible": {
+   "name": "Ansible",
+   "match": [
+    "ansible-playbook"
+   ]
+  },
+  "gcloud": {
+   "name": "Google Cloud",
+   "match": []
+  },
+  "vercel": {
+   "name": "Vercel",
+   "match": []
+  },
+  "netlify": {
+   "name": "Netlify",
+   "match": []
+  },
+  "wrangler": {
+   "name": "Cloudflare",
+   "match": []
+  },
+  "fly": {
+   "name": "Fly.io",
+   "match": [
+    "flyctl"
+   ]
+  },
+  "caddy": {
+   "name": "Caddy",
+   "match": []
+  },
+  "nginx": {
+   "name": "nginx",
+   "match": []
+  },
+  "nix": {
+   "name": "Nix",
+   "match": [
+    "nix-shell",
+    "nixos-rebuild"
+   ]
+  },
+  "brew": {
+   "name": "Homebrew",
+   "match": []
+  },
+  "apt": {
+   "name": "apt",
+   "match": [
+    "apt-get",
+    "dpkg"
+   ]
+  },
+  "dnf": {
+   "name": "dnf",
+   "match": [
+    "rpm-ostree"
+   ]
+  },
+  "pacman": {
+   "name": "pacman",
+   "match": [
+    "yay",
+    "paru"
+   ]
+  }
+ },
+ "shells": [
+  "zsh",
+  "bash",
+  "fish",
+  "sh",
+  "dash",
+  "nu",
+  "pwsh",
+  "powershell",
+  "cmd",
+  "elvish",
+  "xonsh",
+  "tcsh",
+  "csh",
+  "ksh",
+  "ion"
+ ],
+ "interpreters": [
+  "node",
+  "bun",
+  "bunx",
+  "deno",
+  "python",
+  "python3",
+  "npx",
+  "pnpm",
+  "yarn",
+  "uv",
+  "uvx",
+  "ruby",
+  "bundle",
+  "env",
+  "sudo",
+  "nice",
+  "time",
+  "watch",
+  "nodemon"
+ ],
+ "shellIcons": [
+  "zsh",
+  "bash",
+  "fish",
+  "nu"
+ ],
+ "mono": [
+  "codex",
+  "pi",
+  "opencode",
+  "cursor",
+  "copilot",
+  "grok",
+  "dsh-tui",
+  "goose",
+  "kimi",
+  "kiro",
+  "hermes",
+  "mastracode",
+  "qoder",
+  "muse",
+  "command-code",
+  "prime-agent",
+  "ollama",
+  "omp",
+  "agent",
+  "shell",
+  "vim",
+  "nvim",
+  "hx",
+  "emacs",
+  "nano",
+  "less",
+  "lazygit",
+  "git",
+  "gh",
+  "glab",
+  "htop",
+  "ssh",
+  "tmux",
+  "rg",
+  "curl",
+  "ffmpeg",
+  "make",
+  "cmake",
+  "jupyter",
+  "node",
+  "bun",
+  "deno",
+  "python",
+  "uv",
+  "poetry",
+  "ruby",
+  "go",
+  "cargo",
+  "java",
+  "gradle",
+  "mvn",
+  "dotnet",
+  "php",
+  "composer",
+  "iex",
+  "erl",
+  "ghci",
+  "ocaml",
+  "zig",
+  "swift",
+  "kotlin",
+  "scala",
+  "lua",
+  "perl",
+  "julia",
+  "dart",
+  "flutter",
+  "tsc",
+  "npm",
+  "pnpm",
+  "yarn",
+  "vite",
+  "next",
+  "astro",
+  "nuxt",
+  "turbo",
+  "webpack",
+  "esbuild",
+  "vitest",
+  "jest",
+  "pytest",
+  "eslint",
+  "prettier",
+  "biome",
+  "ruff",
+  "expo",
+  "tauri",
+  "electron",
+  "prisma",
+  "supabase",
+  "django-admin",
+  "flask",
+  "fastapi",
+  "psql",
+  "mysql",
+  "sqlite3",
+  "redis-cli",
+  "mongosh",
+  "docker",
+  "podman",
+  "kubectl",
+  "helm",
+  "terraform",
+  "ansible",
+  "gcloud",
+  "vercel",
+  "netlify",
+  "wrangler",
+  "fly",
+  "caddy",
+  "nginx",
+  "nix",
+  "brew",
+  "apt",
+  "dnf",
+  "pacman"
+ ]
+}

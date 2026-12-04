@@ -1,0 +1,55 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "herdr-nav",
+  "title": "Herdr",
+  "description": "Jump to any Herdr tab from anywhere on macOS",
+  "icon": "icon.png",
+  "author": "ajchemist",
+  "license": "MIT",
+  "categories": [
+    "Developer Tools",
+    "Productivity"
+  ],
+  "platforms": [
+    "macOS"
+  ],
+  "commands": [
+    {
+      "name": "go-to-tab",
+      "title": "Go to Herdr Tab",
+      "subtitle": "Herdr",
+      "description": "Search Herdr spaces, tabs and agents, then jump there",
+      "mode": "view"
+    },
+    {
+      "name": "open-nav",
+      "title": "Open Herdr Navigator",
+      "subtitle": "Herdr",
+      "description": "Launch Herdr, or bring it forward with its cmd+p navigator (jump mod) open",
+      "mode": "no-view"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^2.0.3"
+  },
+  "devDependencies": {
+    "@lobehub/icons-static-svg": "^1.107.0",
+    "@raycast/eslint-config": "^2.2.0",
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "eslint": "^9",
+    "prettier": "^3",
+    "simple-icons": "^16.39.0",
+    "typescript": "^5.9.0"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "lint": "ray lint",
+    "fix-lint": "ray lint --fix",
+    "typecheck": "tsc --noEmit",
+    "gen-programs": "node scripts/gen-programs.mjs"
+  },
+  "packageManager": "bun@1.4.2"
+}
